@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "fire-emblem-sacred-stones-gba-toolkit",
+  "name": "Fire Emblem: The Sacred Stones Co-op Kit",
+  "system": "Game Boy Advance",
+  "edition": "USA v1.0",
+  "mode": "2-8 players command armies together",
+  "requirements": "Fire Emblem: The Sacred Stones USA v1.0 ROM, Game Boy Advance emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/fire-emblem-sacred-stones-gba-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
